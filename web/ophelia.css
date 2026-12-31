@@ -1,0 +1,55 @@
+/* Ophelia for the web. Follows the system, or set data-theme on <html> */
+:root {
+  color-scheme: light dark;
+  --canvas: light-dark(#ffffff, #242b35);
+  --panel: light-dark(#f4f8fc, #2b333e);
+  --raised: light-dark(#e7f0f7, #37404e);
+  --line: light-dark(#c9dcec, #4b5869);
+  --muted: light-dark(#617284, #8d9eb2);
+  --soft: light-dark(#4b596c, #b3bfcc);
+  --text: light-dark(#2d394a, #e1e7ed);
+  --strong: light-dark(#171e2b, #ffffff);
+  --accent: light-dark(#c53377, #f7a4c4);
+  --on-accent: light-dark(#ffffff, #242b35);
+  --mark: light-dark(#c53377, #f7a4c4);
+  --ok: light-dark(#0d7f50, #a0e1ba);
+  --warn: light-dark(#8f6807, #f1e09f);
+  --error: light-dark(#d12b3c, #f57f85);
+  --info: light-dark(#2a73b0, #94c9f2);
+  --code-keyword: light-dark(#c53377, #f7a4c4);
+  --code-function: light-dark(#2a73b0, #94c9f2);
+  --code-string: light-dark(#0d7f50, #a0e1ba);
+  --code-type: light-dark(#187a84, #afdee4);
+  --code-number: light-dark(#a45862, #f5ced1);
+  --code-macro: light-dark(#187a84, #afdee4);
+  --radius: 16px;
+  --font-sans: "Fredoka", system-ui, sans-serif;
+  --font-mono: "Rec Mono Casual", ui-monospace, monospace;
+}
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+
+/* Tailwind 4: import after "tailwindcss" */
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-panel: var(--panel);
+  --color-raised: var(--raised);
+  --color-line: var(--line);
+  --color-muted: var(--muted);
+  --color-soft: var(--soft);
+  --color-text: var(--text);
+  --color-strong: var(--strong);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-mark: var(--mark);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --color-error: var(--error);
+  --color-info: var(--info);
+  --color-code-keyword: var(--code-keyword);
+  --color-code-function: var(--code-function);
+  --color-code-string: var(--code-string);
+  --color-code-type: var(--code-type);
+  --color-code-number: var(--code-number);
+  --color-code-macro: var(--code-macro);
+}

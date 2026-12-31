@@ -1,0 +1,44 @@
+# Ophelia Matinee for Alacritty
+[window]
+padding = { x = 18, y = 16 }
+decorations = "None"
+
+[font]
+size = 11.0
+normal = { family = "Rec Mono Casual" }
+
+[cursor.style]
+shape = "Block"
+blinking = "Off"
+
+[colors.primary]
+background = "#f4f8fc"
+foreground = "#2d394a"
+
+[colors.cursor]
+text = "#f4f8fc"
+cursor = "#c53377"
+
+[colors.selection]
+text = "CellForeground"
+background = "#c9dcec"
+
+[colors.normal]
+black = "#171e2b"
+red = "#d12b3c"
+green = "#0d7f50"
+yellow = "#8f6807"
+blue = "#2a73b0"
+magenta = "#c53377"
+cyan = "#187a84"
+white = "#4b596c"
+
+[colors.bright]
+black = "#617284"
+red = "#a45862"
+green = "#0d7f50"
+yellow = "#8f6807"
+blue = "#2a73b0"
+magenta = "#c53377"
+cyan = "#187a84"
+white = "#2d394a"

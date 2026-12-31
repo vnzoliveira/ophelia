@@ -1,0 +1,39 @@
+// Ophelia Midnight for niri. Paste into ~/.config/niri/config.kdl
+layout {
+    gaps 20
+    background-color "#242b35"
+
+    focus-ring {
+        width 4
+        active-color "#f7a4c4"
+        inactive-color "#4b5869"
+        urgent-color "#f57f85"
+    }
+    border {
+        off
+    }
+    shadow {
+        on
+        softness 0
+        spread 0
+        offset x=6 y=6
+        color "#171e2b"
+    }
+    tab-indicator {
+        active-color "#f7a4c4"
+        inactive-color "#8d9eb2"
+    }
+    insert-hint {
+        color "#f7a4c480"
+    }
+}
+
+window-rule {
+    geometry-corner-radius 16
+    clip-to-geometry true
+}
+
+cursor {
+    xcursor-theme "Ophelia-Midnight"
+    xcursor-size 32
+}

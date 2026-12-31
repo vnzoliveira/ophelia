@@ -1,0 +1,23 @@
+# Ophelia Midnight for Ghostty
+background = #2b333e
+foreground = #e1e7ed
+cursor-color = #f7a4c4
+cursor-text = #2b333e
+selection-background = #4b5869
+selection-foreground = #ffffff
+palette = 0=#4b5869
+palette = 1=#f57f85
+palette = 2=#a0e1ba
+palette = 3=#f1e09f
+palette = 4=#94c9f2
+palette = 5=#f7a4c4
+palette = 6=#afdee4
+palette = 7=#b3bfcc
+palette = 8=#8d9eb2
+palette = 9=#f5ced1
+palette = 10=#a0e1ba
+palette = 11=#f1e09f
+palette = 12=#94c9f2
+palette = 13=#f7a4c4
+palette = 14=#afdee4
+palette = 15=#ffffff

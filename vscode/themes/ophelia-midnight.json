@@ -1,0 +1,197 @@
+{
+  "name": "Ophelia Midnight",
+  "type": "dark",
+  "semanticHighlighting": true,
+  "colors": {
+    "editor.background": "#2b333e",
+    "editor.foreground": "#e1e7ed",
+    "editorCursor.foreground": "#f7a4c4",
+    "editor.selectionBackground": "#4b5869",
+    "editor.lineHighlightBackground": "#37404e",
+    "editorLineNumber.foreground": "#8d9eb2",
+    "editorLineNumber.activeForeground": "#ffffff",
+    "editorIndentGuide.background1": "#37404e",
+    "editorIndentGuide.activeBackground1": "#4b5869",
+    "editorError.foreground": "#f57f85",
+    "editorWarning.foreground": "#f1e09f",
+    "editorInfo.foreground": "#94c9f2",
+    "editorGutter.addedBackground": "#a0e1ba",
+    "editorGutter.modifiedBackground": "#f1e09f",
+    "editorGutter.deletedBackground": "#f57f85",
+    "editorWidget.background": "#37404e",
+    "editorWidget.border": "#4b5869",
+    "editorSuggestWidget.selectedBackground": "#4b5869",
+    "activityBar.background": "#242b35",
+    "activityBar.foreground": "#ffffff",
+    "activityBar.inactiveForeground": "#8d9eb2",
+    "activityBarBadge.background": "#f7a4c4",
+    "activityBarBadge.foreground": "#242b35",
+    "sideBar.background": "#242b35",
+    "sideBar.foreground": "#e1e7ed",
+    "sideBar.border": "#4b5869",
+    "list.activeSelectionBackground": "#4b5869",
+    "list.activeSelectionForeground": "#ffffff",
+    "list.hoverBackground": "#37404e",
+    "tab.activeBackground": "#2b333e",
+    "tab.activeForeground": "#ffffff",
+    "tab.activeBorderTop": "#f7a4c4",
+    "tab.inactiveBackground": "#242b35",
+    "tab.inactiveForeground": "#8d9eb2",
+    "tab.border": "#242b35",
+    "editorGroupHeader.tabsBackground": "#242b35",
+    "titleBar.activeBackground": "#242b35",
+    "titleBar.activeForeground": "#e1e7ed",
+    "statusBar.background": "#242b35",
+    "statusBar.foreground": "#b3bfcc",
+    "statusBarItem.remoteBackground": "#f7a4c4",
+    "statusBarItem.remoteForeground": "#242b35",
+    "panel.background": "#2b333e",
+    "panel.border": "#4b5869",
+    "input.background": "#37404e",
+    "input.foreground": "#e1e7ed",
+    "focusBorder": "#f7a4c4",
+    "button.background": "#f7a4c4",
+    "button.foreground": "#242b35",
+    "badge.background": "#f7a4c4",
+    "badge.foreground": "#242b35",
+    "editorBracketHighlight.foreground1": "#b3bfcc",
+    "editorBracketHighlight.foreground2": "#b3bfcc",
+    "editorBracketHighlight.foreground3": "#b3bfcc",
+    "editorBracketHighlight.foreground4": "#b3bfcc",
+    "editorBracketHighlight.foreground5": "#b3bfcc",
+    "editorBracketHighlight.foreground6": "#b3bfcc",
+    "editorBracketHighlight.unexpectedBracket.foreground": "#f57f85",
+    "editorInlayHint.foreground": "#8d9eb2",
+    "editorInlayHint.background": "#00000000",
+    "textLink.foreground": "#94c9f2",
+    "textLink.activeForeground": "#94c9f2",
+    "editor.findMatchBackground": "#6a6a5d",
+    "editor.findMatchHighlightBackground": "#6a6a5d99",
+    "editor.wordHighlightBackground": "#4b586999",
+    "editorBracketMatch.background": "#37404e",
+    "editorBracketMatch.border": "#8d9eb2",
+    "list.highlightForeground": "#f7a4c4",
+    "progressBar.background": "#f7a4c4",
+    "gitDecoration.addedResourceForeground": "#a0e1ba",
+    "gitDecoration.modifiedResourceForeground": "#f1e09f",
+    "gitDecoration.deletedResourceForeground": "#f57f85",
+    "gitDecoration.untrackedResourceForeground": "#94c9f2",
+    "gitDecoration.ignoredResourceForeground": "#8d9eb2",
+    "gitDecoration.conflictingResourceForeground": "#f57f85",
+    "terminal.ansiBlack": "#4b5869",
+    "terminal.ansiRed": "#f57f85",
+    "terminal.ansiGreen": "#a0e1ba",
+    "terminal.ansiYellow": "#f1e09f",
+    "terminal.ansiBlue": "#94c9f2",
+    "terminal.ansiMagenta": "#f7a4c4",
+    "terminal.ansiCyan": "#afdee4",
+    "terminal.ansiWhite": "#b3bfcc",
+    "terminal.ansiBrightBlack": "#8d9eb2",
+    "terminal.ansiBrightRed": "#f5ced1",
+    "terminal.ansiBrightGreen": "#a0e1ba",
+    "terminal.ansiBrightYellow": "#f1e09f",
+    "terminal.ansiBrightBlue": "#94c9f2",
+    "terminal.ansiBrightMagenta": "#f7a4c4",
+    "terminal.ansiBrightCyan": "#afdee4",
+    "terminal.ansiBrightWhite": "#ffffff"
+  },
+  "tokenColors": [
+    {
+      "scope": [
+        "keyword",
+        "storage",
+        "storage.type.modifier",
+        "storage.type.variable",
+        "keyword.control"
+      ],
+      "settings": {
+        "foreground": "#f7a4c4"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function",
+        "support.function",
+        "variable.function"
+      ],
+      "settings": {
+        "foreground": "#94c9f2"
+      }
+    },
+    {
+      "scope": [
+        "string",
+        "punctuation.definition.string"
+      ],
+      "settings": {
+        "foreground": "#a0e1ba"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.type",
+        "entity.name.class",
+        "support.type",
+        "support.class",
+        "storage.type.built-in",
+        "storage.type.primitive",
+        "storage.type.numeric",
+        "storage.type.string",
+        "storage.type.boolean",
+        "storage.type.error",
+        "storage.type.c",
+        "storage.type.cs",
+        "keyword.type"
+      ],
+      "settings": {
+        "foreground": "#afdee4"
+      }
+    },
+    {
+      "scope": [
+        "constant.numeric",
+        "constant.language",
+        "constant.character"
+      ],
+      "settings": {
+        "foreground": "#f5ced1"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function.macro",
+        "entity.other.attribute-name",
+        "meta.annotation",
+        "meta.attribute"
+      ],
+      "settings": {
+        "foreground": "#afdee4"
+      }
+    },
+    {
+      "scope": [
+        "punctuation",
+        "keyword.operator",
+        "meta.brace"
+      ],
+      "settings": {
+        "foreground": "#b3bfcc"
+      }
+    },
+    {
+      "scope": [
+        "comment",
+        "punctuation.definition.comment"
+      ],
+      "settings": {
+        "foreground": "#8d9eb2"
+      }
+    }
+  ],
+  "semanticTokenColors": {
+    "variable": "#e1e7ed",
+    "property": "#e1e7ed",
+    "parameter": "#e1e7ed",
+    "macro": "#afdee4"
+  }
+}

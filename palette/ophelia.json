@@ -1,0 +1,36 @@
+{
+  "midnight": {
+    "stage": "#242b35",
+    "set": "#2b333e",
+    "drape": "#37404e",
+    "seam": "#4b5869",
+    "hush": "#8d9eb2",
+    "aside": "#b3bfcc",
+    "verse": "#e1e7ed",
+    "lead": "#ffffff",
+    "peony": "#f7a4c4",
+    "clover": "#a0e1ba",
+    "bluebell": "#94c9f2",
+    "frost": "#afdee4",
+    "blush": "#f5ced1",
+    "daisy": "#f1e09f",
+    "poppy": "#f57f85"
+  },
+  "matinee": {
+    "stage": "#ffffff",
+    "set": "#f4f8fc",
+    "drape": "#e7f0f7",
+    "seam": "#c9dcec",
+    "hush": "#617284",
+    "aside": "#4b596c",
+    "verse": "#2d394a",
+    "lead": "#171e2b",
+    "peony": "#c53377",
+    "clover": "#0d7f50",
+    "bluebell": "#2a73b0",
+    "frost": "#187a84",
+    "blush": "#a45862",
+    "daisy": "#8f6807",
+    "poppy": "#d12b3c"
+  }
+}

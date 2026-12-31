@@ -1,0 +1,39 @@
+// Ophelia Matinee for niri. Paste into ~/.config/niri/config.kdl
+layout {
+    gaps 20
+    background-color "#ffffff"
+
+    focus-ring {
+        width 4
+        active-color "#c53377"
+        inactive-color "#c9dcec"
+        urgent-color "#d12b3c"
+    }
+    border {
+        off
+    }
+    shadow {
+        on
+        softness 0
+        spread 0
+        offset x=6 y=6
+        color "#171e2b"
+    }
+    tab-indicator {
+        active-color "#c53377"
+        inactive-color "#617284"
+    }
+    insert-hint {
+        color "#c5337780"
+    }
+}
+
+window-rule {
+    geometry-corner-radius 16
+    clip-to-geometry true
+}
+
+cursor {
+    xcursor-theme "Ophelia-Matinee"
+    xcursor-size 32
+}

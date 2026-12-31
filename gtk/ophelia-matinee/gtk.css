@@ -1,0 +1,50 @@
+/* Ophelia Matinee for GTK 4, libadwaita and adw-gtk3.
+   Copy to ~/.config/gtk-4.0/gtk.css and ~/.config/gtk-3.0/gtk.css */
+@define-color accent_color #c53377;
+@define-color accent_bg_color #c53377;
+@define-color accent_fg_color #ffffff;
+@define-color destructive_color #d12b3c;
+@define-color destructive_bg_color #d12b3c;
+@define-color destructive_fg_color #ffffff;
+@define-color success_color #0d7f50;
+@define-color success_bg_color #0d7f50;
+@define-color success_fg_color #f4f8fc;
+@define-color warning_color #8f6807;
+@define-color warning_bg_color #8f6807;
+@define-color warning_fg_color #f4f8fc;
+@define-color error_color #d12b3c;
+@define-color error_bg_color #d12b3c;
+@define-color error_fg_color #ffffff;
+@define-color window_bg_color #f4f8fc;
+@define-color window_fg_color #2d394a;
+@define-color view_bg_color #f4f8fc;
+@define-color view_fg_color #2d394a;
+@define-color headerbar_bg_color #ffffff;
+@define-color headerbar_fg_color #171e2b;
+@define-color headerbar_border_color #c9dcec;
+@define-color headerbar_backdrop_color #f4f8fc;
+@define-color headerbar_shade_color #c9dcec;
+@define-color sidebar_bg_color #ffffff;
+@define-color sidebar_fg_color #2d394a;
+@define-color sidebar_backdrop_color #ffffff;
+@define-color sidebar_shade_color #c9dcec;
+@define-color secondary_sidebar_bg_color #ffffff;
+@define-color secondary_sidebar_fg_color #2d394a;
+@define-color card_bg_color #e7f0f7;
+@define-color card_fg_color #2d394a;
+@define-color card_shade_color #c9dcec;
+@define-color popover_bg_color #e7f0f7;
+@define-color popover_fg_color #2d394a;
+@define-color popover_shade_color #c9dcec;
+@define-color dialog_bg_color #e7f0f7;
+@define-color dialog_fg_color #2d394a;
+@define-color thumbnail_bg_color #e7f0f7;
+@define-color thumbnail_fg_color #2d394a;
+@define-color shade_color #c9dcec;
+@define-color scrollbar_outline_color #c9dcec;
+
+/* Ophelia's own shapes */
+button, entry { border-radius: 12px; }
+.card, button.suggested-action, button.opaque { border: 2px solid #171e2b; box-shadow: 3px 3px 0 #171e2b; }
+button.suggested-action { background: #f7a4c4; color: #171e2b; }
+.card { border-radius: 16px; }

@@ -1,0 +1,28 @@
+{
+  "name": "ophelia-theme",
+  "displayName": "Ophelia",
+  "version": "1.0.0",
+  "publisher": "vnzoliveira",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Ophelia Midnight",
+        "uiTheme": "vs-dark",
+        "path": "./themes/ophelia-midnight.json"
+      },
+      {
+        "label": "Ophelia Matinee",
+        "uiTheme": "vs",
+        "path": "./themes/ophelia-matinee.json"
+      }
+    ]
+  },
+  "license": "MIT",
+  "description": "Soft cartoon colours, light and dark"
+}

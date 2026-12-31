@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- bat, delta and Sublime Text -->
+<plist version="1.0"><dict>
+  <key>name</key><string>Ophelia Midnight</string>
+  <key>settings</key><array>
+    <dict><key>settings</key><dict><key>background</key><string>#2b333e</string><key>foreground</key><string>#e1e7ed</string><key>caret</key><string>#f7a4c4</string><key>lineHighlight</key><string>#37404e</string><key>selection</key><string>#4b5869</string><key>gutterForeground</key><string>#8d9eb2</string></dict></dict>
+    <dict><key>scope</key><string>keyword, storage, storage.type.modifier, storage.type.variable, keyword.control</string><key>settings</key><dict><key>foreground</key><string>#f7a4c4</string></dict></dict>
+    <dict><key>scope</key><string>entity.name.function, support.function, variable.function</string><key>settings</key><dict><key>foreground</key><string>#94c9f2</string></dict></dict>
+    <dict><key>scope</key><string>string, punctuation.definition.string</string><key>settings</key><dict><key>foreground</key><string>#a0e1ba</string></dict></dict>
+    <dict><key>scope</key><string>entity.name.type, entity.name.class, support.type, support.class, storage.type.built-in, storage.type.primitive, storage.type.numeric, storage.type.string, storage.type.boolean, storage.type.error, storage.type.c, storage.type.cs, keyword.type</string><key>settings</key><dict><key>foreground</key><string>#afdee4</string></dict></dict>
+    <dict><key>scope</key><string>constant.numeric, constant.language, constant.character</string><key>settings</key><dict><key>foreground</key><string>#f5ced1</string></dict></dict>
+    <dict><key>scope</key><string>entity.name.function.macro, entity.other.attribute-name, meta.annotation, meta.attribute</string><key>settings</key><dict><key>foreground</key><string>#afdee4</string></dict></dict>
+    <dict><key>scope</key><string>punctuation, keyword.operator, meta.brace</string><key>settings</key><dict><key>foreground</key><string>#b3bfcc</string></dict></dict>
+    <dict><key>scope</key><string>comment, punctuation.definition.comment</string><key>settings</key><dict><key>foreground</key><string>#8d9eb2</string></dict></dict>
+    <dict><key>scope</key><string>markup.inserted</string><key>settings</key><dict><key>foreground</key><string>#a0e1ba</string></dict></dict>
+    <dict><key>scope</key><string>markup.deleted</string><key>settings</key><dict><key>foreground</key><string>#f57f85</string></dict></dict>
+    <dict><key>scope</key><string>markup.changed</string><key>settings</key><dict><key>foreground</key><string>#f1e09f</string></dict></dict>
+  </array>
+</dict></plist>

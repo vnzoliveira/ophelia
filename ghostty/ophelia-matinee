@@ -1,0 +1,23 @@
+# Ophelia Matinee for Ghostty
+background = #f4f8fc
+foreground = #2d394a
+cursor-color = #c53377
+cursor-text = #f4f8fc
+selection-background = #c9dcec
+selection-foreground = #171e2b
+palette = 0=#171e2b
+palette = 1=#d12b3c
+palette = 2=#0d7f50
+palette = 3=#8f6807
+palette = 4=#2a73b0
+palette = 5=#c53377
+palette = 6=#187a84
+palette = 7=#4b596c
+palette = 8=#617284
+palette = 9=#a45862
+palette = 10=#0d7f50
+palette = 11=#8f6807
+palette = 12=#2a73b0
+palette = 13=#c53377
+palette = 14=#187a84
+palette = 15=#2d394a
