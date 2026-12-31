@@ -1,12 +1,50 @@
-# Ophelia
+<div align="center">
 
-Soft cartoon colours for your desktop, terminal and editor. **Midnight** is dark, **Matinee** is light.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/hero-midnight.webp">
+  <img src="docs/hero-matinee.webp" alt="Ophelia: a smiling pink flower in a cartoon garden" width="100%">
+</picture>
 
-![The fifteen colours, Midnight above and Matinee below](docs/palette.svg)
+<h3>Soft cartoon colours for your desktop, terminal and editor.</h3>
 
-| Midnight | Matinee |
-|---|---|
+<img alt="dark: Midnight" src="https://img.shields.io/badge/dark-Midnight-f7a4c4?style=flat-square&labelColor=2b333e">
+<img alt="light: Matinee" src="https://img.shields.io/badge/light-Matinee-94c9f2?style=flat-square&labelColor=2b333e">
+<img alt="colours: 15" src="https://img.shields.io/badge/colours-15-a0e1ba?style=flat-square&labelColor=2b333e">
+<img alt="licence: MIT" src="https://img.shields.io/badge/licence-MIT-f1e09f?style=flat-square&labelColor=2b333e">
+
+**[Gallery](#gallery)** · **[Install](#install)** · **[Ports](#ports)** · **[Palette](#palette)** · **[Licence](#licence)**
+
+</div>
+
+<br>
+
+Ophelia is one small palette with two moods. **Midnight** is for when the house lights go down, **Matinee** is for the afternoon show. Both use the same fifteen names, so pink is always a keyword and green is always a string, wherever you are.
+
+| 🌙 Midnight | ☀️ Matinee |
+|:---:|:---:|
 | ![Neovim in Midnight](docs/ophelia-midnight-nvim.webp) | ![Neovim in Matinee](docs/ophelia-matinee-nvim.webp) |
+
+## Gallery
+
+<div align="center">
+
+**VS Code**
+
+<img src="docs/vscode.webp" alt="SQL and TypeScript files in VS Code with Ophelia Midnight" width="100%">
+
+**JetBrains IDEs**
+
+<img src="docs/jetbrains.webp" alt="A C# file in Rider, with Midnight on the left and Matinee on the right" width="100%">
+
+**Terminal**
+
+<img src="docs/kitty.webp" alt="The terminal colours in kitty, with Midnight on the left and Matinee on the right" width="100%">
+
+**Icons and cursors**
+
+<img src="docs/icons.webp" alt="Folder icons, app icons and cursors, with Midnight on the left and Matinee on the right" width="100%">
+
+</div>
 
 ## Install
 
@@ -42,7 +80,14 @@ By hand:
 
 ## Palette
 
-Also in [`palette/ophelia.json`](palette/ophelia.json), to make a port of your own.
+<img src="docs/palette.svg" alt="The fifteen colours as flowers, Midnight above and Matinee below" width="100%">
+
+Eight neutrals set the stage and seven flowers do the talking. The values are also in [`palette/ophelia.json`](palette/ophelia.json), to make a port of your own.
+
+<details>
+<summary><b>All the hex values, and what each colour is for</b></summary>
+
+<br>
 
 | Name | Midnight | Matinee | For |
 |---|---|---|---|
@@ -62,8 +107,10 @@ Also in [`palette/ophelia.json`](palette/ophelia.json), to make a port of your o
 | daisy | `#f1e09f` | `#8f6807` | Warnings |
 | poppy | `#f57f85` | `#d12b3c` | Errors |
 
+</details>
+
 ## Licence
 
 [MIT](LICENSE). Copyright © 2026 Vinicius Pessonio de Oliveira.
 
-The licence covers the files here, except the logo in `vscode/icon.png` and `jetbrains/META-INF/pluginIcon.svg` (all rights reserved), and not the name. If you publish a changed version, please give it a name of its own. “Based on Ophelia” is fine.
+The licence covers the files here, except the logo in `vscode/icon.png` and `jetbrains/META-INF/pluginIcon.svg` and the artwork in `docs/hero-midnight.webp` and `docs/hero-matinee.webp` (all rights reserved), and not the name. If you publish a changed version, please give it a name of its own. “Based on Ophelia” is fine.
