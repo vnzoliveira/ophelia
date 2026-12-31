@@ -58,6 +58,8 @@ On Linux, from this folder:
 
 It works in your home folder and never asks for a password. On KDE Plasma it sets the colours, icons and cursor. On GNOME and other GTK desktops it sets the icons, cursor and GTK colours, and keeps your old `gtk.css`. For terminals and editors it copies the theme and tells you what to choose.
 
+Only want the editor theme? The [latest release](https://github.com/vnzoliveira/ophelia/releases/latest) has a `.vsix` for VS Code and a `.jar` for JetBrains IDEs, ready to install from file.
+
 ## Ports
 
 | Folder | For |
