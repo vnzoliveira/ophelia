@@ -17,7 +17,7 @@ if [[ "${1:-}" == remove ]]; then
   rm -f "$data"/color-schemes/Ophelia{Midnight,Matinee}.colors "$data"/konsole/Ophelia{Midnight,Matinee}.colorscheme \
     "$conf"/btop/themes/ophelia-{midnight,matinee}.theme \
     "$conf"/nvim/colors/ophelia-{midnight,matinee}.lua "$conf"/kitty/ophelia-{midnight,matinee}.conf \
-    "$conf"/alacritty/ophelia-{midnight,matinee}.toml "$conf"/ghostty/themes/ophelia-{midnight,matinee} \
+    "$conf"/alacritty/ophelia-{midnight,matinee}.toml "$conf"/starship/ophelia-{midnight,matinee}.toml "$conf"/ghostty/themes/ophelia-{midnight,matinee} \
     "$conf"/bat/themes/Ophelia\ {Midnight,Matinee}.tmTheme
   rm -rf "${old_copies[@]}"
   for e in "${editors[@]}"; do
@@ -72,6 +72,7 @@ if have nvim; then mkdir -p "$conf/nvim/colors"; cp nvim/colors/*.lua "$conf/nvi
 if have kitty; then mkdir -p "$conf/kitty"; cp kitty/*.conf "$conf/kitty/"; say "kitty: add 'include ophelia-$v.conf' to kitty.conf"; fi
 if have ghostty; then mkdir -p "$conf/ghostty/themes"; cp ghostty/* "$conf/ghostty/themes/"; say "Ghostty: theme = ophelia-$v"; fi
 if have alacritty; then mkdir -p "$conf/alacritty"; cp alacritty/*.toml "$conf/alacritty/"; say "Alacritty: import ophelia-$v.toml"; fi
+if have starship; then mkdir -p "$conf/starship"; cp starship/*.toml "$conf/starship/"; say "Starship: set STARSHIP_CONFIG to $conf/starship/ophelia-$v.toml before 'starship init'"; fi
 
 if ((kde)); then
   echo "Applying to KDE Plasma"

@@ -1,0 +1,81 @@
+# Ophelia Midnight for Starship.
+# Some of Starship's own language symbols need a Nerd Font.
+#
+# As your whole prompt, add this to your shell's startup file, before "starship init":
+#   export STARSHIP_CONFIG=~/.config/starship/ophelia-midnight.toml
+#
+# To keep your own prompt, copy the "palette" line to the top of your starship.toml
+# and the [palettes.ophelia-midnight] block to the end of it.
+
+"$schema" = "https://starship.rs/config-schema.json"
+
+palette = "ophelia-midnight"
+
+[character]
+success_symbol = "[❀](peony)"
+error_symbol = "[❀](poppy)"
+vimcmd_symbol = "[❀](bluebell)"
+vimcmd_visual_symbol = "[❀](daisy)"
+vimcmd_replace_symbol = "[❀](blush)"
+vimcmd_replace_one_symbol = "[❀](blush)"
+
+[directory]
+style = "peony"
+repo_root_style = "bold lead"
+before_repo_root_style = "hush"
+read_only_style = "poppy"
+
+[git_branch]
+symbol = ""
+style = "clover"
+
+[git_commit]
+style = "clover"
+
+[git_state]
+style = "daisy"
+
+[git_status]
+style = "daisy"
+
+[cmd_duration]
+style = "hush"
+
+[jobs]
+style = "bluebell"
+
+[status]
+style = "poppy"
+
+[username]
+style_user = "aside"
+style_root = "bold poppy"
+
+[hostname]
+style = "bluebell"
+
+[palettes.ophelia-midnight]
+stage = "#242b35"
+set = "#2b333e"
+drape = "#37404e"
+seam = "#4b5869"
+hush = "#8d9eb2"
+aside = "#b3bfcc"
+verse = "#e1e7ed"
+lead = "#ffffff"
+peony = "#f7a4c4"
+clover = "#a0e1ba"
+bluebell = "#94c9f2"
+frost = "#afdee4"
+blush = "#f5ced1"
+daisy = "#f1e09f"
+poppy = "#f57f85"
+# the usual names, so modules not listed above match too
+black = "#4b5869"
+red = "#f57f85"
+green = "#a0e1ba"
+yellow = "#f1e09f"
+blue = "#94c9f2"
+purple = "#f7a4c4"
+cyan = "#afdee4"
+white = "#b3bfcc"

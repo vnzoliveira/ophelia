@@ -67,7 +67,7 @@ It works in your home folder and never asks for a password. On KDE Plasma it set
 | `icons`, `cursors` | Folders, files, a few apps, every pointer |
 | `vscode`, `nvim`, `bat` | VS Code, Neovim, bat |
 | `jetbrains` | IntelliJ IDEA, Rider and the other JetBrains IDEs, 2026.1 or newer |
-| `alacritty`, `kitty`, `ghostty`, `zsh`, `btop` | Terminals and what runs in them |
+| `alacritty`, `kitty`, `ghostty`, `zsh`, `starship`, `btop` | Terminals and what runs in them |
 | `niri`, `dms` | niri, DankMaterialShell |
 | `web` | CSS variables and a Tailwind 4 block |
 
@@ -77,6 +77,7 @@ By hand:
 - DankMaterialShell: Settings, Theme & Colors, Custom, and pick `dms/ophelia.json`.
 - Qt outside KDE: copy `qt6ct/*.conf` to `~/.config/qt6ct/colors/` and choose it in qt6ct with the Fusion style.
 - zsh with powerlevel10k: source `zsh/ophelia-midnight.zsh` at the end of `~/.zshrc`.
+- Starship: copy `starship/*.toml` to `~/.config/starship/` and point `STARSHIP_CONFIG` at the one you like, before `starship init`. To keep your own prompt, copy only the palette, as the top of the file explains.
 
 ## Palette
 
