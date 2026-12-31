@@ -65,4 +65,4 @@ Also in [`palette/ophelia.json`](palette/ophelia.json), to make a port of your o
 
 [MIT](LICENSE). Copyright © 2026 Vinicius Pessonio de Oliveira.
 
-The licence covers the files here, not the name. If you publish a changed version, please give it a name of its own. “Based on Ophelia” is fine.
+The licence covers the files here, except the logo in `vscode/icon.png` (all rights reserved), and not the name. If you publish a changed version, please give it a name of its own. “Based on Ophelia” is fine.

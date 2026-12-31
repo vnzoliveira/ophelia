@@ -8,7 +8,9 @@ cd "$(dirname "$(readlink -f "$0")")"
 data="${XDG_DATA_HOME:-$HOME/.local/share}"; conf="${XDG_CONFIG_HOME:-$HOME/.config}"
 have() { command -v "$1" >/dev/null 2>&1; }
 say() { printf '  %s\n' "$*"; }
-exts=("$HOME/.vscode/extensions" "$HOME/.vscode-oss/extensions")
+editors=(code code-oss codium)
+# earlier versions copied the theme here, where VS Code does not see it
+old_copies=("$HOME/.vscode/extensions/ophelia-theme" "$HOME/.vscode-oss/extensions/ophelia-theme")
 
 if [[ "${1:-}" == remove ]]; then
   rm -rf "$data"/icons/Ophelia-{Midnight,Matinee} "$data"/icons/Ophelia-Icons-{Midnight,Matinee}
@@ -17,7 +19,10 @@ if [[ "${1:-}" == remove ]]; then
     "$conf"/nvim/colors/ophelia-{midnight,matinee}.lua "$conf"/kitty/ophelia-{midnight,matinee}.conf \
     "$conf"/alacritty/ophelia-{midnight,matinee}.toml "$conf"/ghostty/themes/ophelia-{midnight,matinee} \
     "$conf"/bat/themes/Ophelia\ {Midnight,Matinee}.tmTheme
-  for e in "${exts[@]}"; do rm -rf "$e/ophelia-theme"; done
+  rm -rf "${old_copies[@]}"
+  for e in "${editors[@]}"; do
+    if have "$e"; then "$e" --uninstall-extension vnzoliveira.ophelia-theme >/dev/null 2>&1 || true; fi
+  done
   for g in gtk-3.0 gtk-4.0; do
     f="$conf/$g/gtk.css"
     if [[ -f "$f" ]] && head -1 "$f" | grep -q Ophelia; then
@@ -48,8 +53,18 @@ for t in Ophelia-Icons-Midnight Ophelia-Icons-Matinee; do
 done
 cp kde/*.colors "$data/color-schemes/"; cp konsole/*.colorscheme "$data/konsole/"
 
-for e in "${exts[@]}"; do
-  if [[ -d "$e" ]]; then rm -rf "$e/ophelia-theme"; cp -a vscode "$e/ophelia-theme"; say "VS Code: restart it, then choose Ophelia $V under Color Theme"; fi
+rm -rf "${old_copies[@]}"
+for e in "${editors[@]}"; do
+  have "$e" || continue
+  # a .vsix is a zip with the extension in a folder called "extension"
+  tmp="$(mktemp -d)"; cp -a vscode "$tmp/extension"
+  if (cd "$tmp" && python3 -m zipfile -c ophelia.vsix extension) >/dev/null 2>&1 &&
+    "$e" --install-extension "$tmp/ophelia.vsix" --force >/dev/null 2>&1; then
+    say "VS Code ($e): choose Ophelia $V under Color Theme"
+  else
+    say "VS Code ($e): could not install the theme (this step needs python3)"
+  fi
+  rm -rf "$tmp"
 done
 if have btop; then mkdir -p "$conf/btop/themes"; cp btop/*.theme "$conf/btop/themes/"; say "btop: Esc, Options, Color theme, ophelia-$v"; fi
 if have bat; then mkdir -p "$conf/bat/themes"; cp bat/*.tmTheme "$conf/bat/themes/"; bat cache --build >/dev/null; say "bat: --theme='Ophelia $V'"; fi

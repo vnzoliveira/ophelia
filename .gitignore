@@ -1,0 +1,11 @@
+# built VS Code packages
+*.vsix
+node_modules/
+
+# private brand files, all rights reserved
+ophelia-brand-private/
+ophelia-app-icon.svg
+ophelia-lockup.svg
+ophelia-mark.svg
+ophelia-mark-small.svg
+wallpapers/
