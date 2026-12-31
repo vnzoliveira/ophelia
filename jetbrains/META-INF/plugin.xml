@@ -1,0 +1,20 @@
+<idea-plugin>
+  <id>io.github.vnzoliveira.ophelia</id>
+  <name>Ophelia Theme</name>
+  <version>1.0.0</version>
+  <vendor url="https://github.com/vnzoliveira/ophelia">Vinicius Pessonio de Oliveira</vendor>
+  <description><![CDATA[
+    <p>Soft cartoon colours, dark and light. <b>Midnight</b> is dark, <b>Matinee</b> is light.</p>
+    <p>Each one colours the whole IDE and comes with a matching editor scheme. Choose it in
+    <b>Settings | Appearance &amp; Behavior | Appearance</b>.</p>
+    <p>Ophelia also covers VS Code, Neovim, terminals and Linux desktops. See the
+    <a href="https://github.com/vnzoliveira/ophelia">main repository</a>.</p>
+  ]]></description>
+  <change-notes><![CDATA[<p>First release.</p>]]></change-notes>
+  <idea-version since-build="261"/>
+  <depends>com.intellij.modules.platform</depends>
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="9e8f56ea-75b1-4320-b425-926710b8e9c9" path="/themes/ophelia-midnight.theme.json" targetUi="islands"/>
+    <themeProvider id="66fa11b2-c291-4500-be72-fe271e088e8a" path="/themes/ophelia-matinee.theme.json" targetUi="islands"/>
+  </extensions>
+</idea-plugin>

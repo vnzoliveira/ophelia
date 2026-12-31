@@ -1,5 +1,8 @@
 # built VS Code packages
 *.vsix
+
+# built JetBrains plugins
+jetbrains/*.jar
 node_modules/
 
 # private brand files, all rights reserved

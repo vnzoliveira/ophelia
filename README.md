@@ -28,6 +28,7 @@ It works in your home folder and never asks for a password. On KDE Plasma it set
 | `gtk`, `qt6ct` | GTK 3 and 4, Qt outside KDE |
 | `icons`, `cursors` | Folders, files, a few apps, every pointer |
 | `vscode`, `nvim`, `bat` | VS Code, Neovim, bat |
+| `jetbrains` | IntelliJ IDEA, Rider and the other JetBrains IDEs, 2026.1 or newer |
 | `alacritty`, `kitty`, `ghostty`, `zsh`, `btop` | Terminals and what runs in them |
 | `niri`, `dms` | niri, DankMaterialShell |
 | `web` | CSS variables and a Tailwind 4 block |
@@ -65,4 +66,4 @@ Also in [`palette/ophelia.json`](palette/ophelia.json), to make a port of your o
 
 [MIT](LICENSE). Copyright © 2026 Vinicius Pessonio de Oliveira.
 
-The licence covers the files here, except the logo in `vscode/icon.png` (all rights reserved), and not the name. If you publish a changed version, please give it a name of its own. “Based on Ophelia” is fine.
+The licence covers the files here, except the logo in `vscode/icon.png` and `jetbrains/META-INF/pluginIcon.svg` (all rights reserved), and not the name. If you publish a changed version, please give it a name of its own. “Based on Ophelia” is fine.
